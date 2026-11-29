@@ -1,0 +1,11 @@
+# Secrets / credentials — never commit these to this public repo.
+.env
+.env.*
+*.pem
+*.key
+credentials*
+*secret*
+
+# Dependencies and local data
+node_modules/
+data/
